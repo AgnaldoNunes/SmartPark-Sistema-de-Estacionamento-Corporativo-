@@ -1,0 +1,244 @@
+.pagamentos-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+}
+
+.pagamentos-container h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #234986;
+}
+
+.pagamento-card {
+  background-color: #f1f5f9;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  border-left: 5px solid #234986;
+  font-size: 16px;
+  color: #333;
+  position: relative;
+}
+
+.pagamento-card p {
+  margin: 8px 0;
+}
+
+.botoes-pagamento {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pagamentos-erro {
+  color: #d32f2f;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.pagamentos-mensagem {
+  color: #2e7d32;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+/* Estilos para o modal PIX */
+.pix-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.pix-modal-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.pix-modal h3 {
+  color: #234986;
+  margin-bottom: 20px;
+}
+
+.qr-code-container {
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  display: inline-block;
+  border: 1px solid #eee;
+}
+
+.codigo-pix-container {
+  margin-top: 20px;
+}
+
+.instrucao {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.codigo-pix-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.codigo-pix {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px 0 0 6px;
+  width: 100%;
+  max-width: 250px;
+  font-size: 14px;
+  background: #f9f9f9;
+}
+
+.botao-copiar {
+  padding: 10px 12px;
+  background: #234986;
+  color: white;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.botao-copiar:hover {
+  background: #1a365d;
+}
+
+.pix-modal-botoes {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.botao-cancelar {
+  background: #234986;
+  color: #ffffff;
+  border: 0px solid #234986;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  min-width: 90px;
+}
+
+.botao-cancelar:hover {
+  background: #081e33;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.botao-cancelar:active {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.status-pagamento {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+  font-weight: 500;
+  color: #234986;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 600px) {
+  .pagamentos-container {
+    padding: 16px;
+    margin: 20px;
+  }
+
+  .pagamentos-container h2 {
+    font-size: 24px;
+  }
+
+  .pagamento-card {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .pix-modal-content {
+    padding: 20px;
+    width: 95%;
+  }
+}
+
+.botao-fechar-modal {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #666;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.botao-fechar-modal:hover {
+  color: #333;
+}
+
+.botao-concluir {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  min-width: 90px;
+}
+
+.botao-concluir:hover {
+  background: #114713;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.botao-concluir:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.pix-modal-content {
+  padding: 40px 30px;
+}

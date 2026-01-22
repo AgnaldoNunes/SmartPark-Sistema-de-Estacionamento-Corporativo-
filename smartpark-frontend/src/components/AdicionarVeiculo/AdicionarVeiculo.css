@@ -1,0 +1,210 @@
+.adicionar-veiculo {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.meus-veiculos-titulo {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #234986;
+}
+
+.adicionar-veiculo h3 {
+  text-align: left;
+  font-size: 22px;
+  margin-bottom: 1px;
+  color: #333;
+}
+
+.adicionar-veiculo form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: left;
+  margin-bottom: 32px;
+}
+
+.adicionar-veiculo input,
+.adicionar-veiculo select {
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  background-color: #f1f5f9;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.adicionar-veiculo input:focus,
+.adicionar-veiculo select:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+
+.adicionar-veiculo button {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 0 4px 6px 0;
+  transition: background 0.2s;
+  align-self: center;
+}
+
+.adicionar-veiculo button:hover {
+  background-color: #125ea5;
+}
+
+.botoes-veiculo {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.adicionar-veiculo table {
+  margin-top: 1px;
+  width: 100%;
+  background-color: #f9fafb;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.adicionar-veiculo th,
+.adicionar-veiculo td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.adicionar-veiculo th {
+  background-color: #e3f2fd;
+  color: #333;
+}
+
+.adicionar-veiculo img {
+  max-width: 100px;
+  border-radius: 8px;
+}
+
+.erro {
+  color: #d32f2f;
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+  .adicionar-veiculo {
+    padding: 16px;
+    margin: 20px;
+  }
+
+  .adicionar-veiculo input,
+  .adicionar-veiculo select {
+    width: 100%;
+  }
+
+  .adicionar-veiculo table {
+    font-size: 12px;
+  }
+}
+
+.adicionar-veiculo label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.adicionar-veiculo table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 24px;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.adicionar-veiculo th {
+  background-color: #234986;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.adicionar-veiculo td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+  background-color: #fff;
+}
+
+.adicionar-veiculo tr:hover td {
+  background-color: #f8fafc;
+}
+
+.adicionar-veiculo img {
+  max-width: 100px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.erro {
+  color: #d32f2f;
+  text-align: center;
+  font-size: 16px;
+  margin: 16px 0;
+  padding: 12px;
+  background-color: #fde8e8;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .adicionar-veiculo {
+    padding: 16px;
+    margin: 20px;
+  }
+
+  .meus-veiculos-titulo {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+
+  .adicionar-veiculo h3 {
+    font-size: 20px;
+  }
+
+  .botoes-formulario {
+    flex-direction: column;
+  }
+
+  .adicionar-veiculo button {
+    width: 100%;
+  }
+
+  .adicionar-veiculo table {
+    font-size: 14px;
+  }
+
+  .adicionar-veiculo th,
+  .adicionar-veiculo td {
+    padding: 8px 4px;
+  }
+}

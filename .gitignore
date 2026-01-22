@@ -1,0 +1,14 @@
+venv/
+node_modules/
+/server/api/__pycache__
+/server/api/migrations
+/server/server/__pycache__
+/server/api/tests/__pycache__
+/server/api/utils/__pycache__
+/server/api/serializers/__pycache__
+/server/api/services/__pycache__
+/server/api/views/__pycache__
+/server/api/services/__pycache__
+/server/api/services/__pycache__
+/server/api/services/__pycache__
+/server/api/services/__pycache__

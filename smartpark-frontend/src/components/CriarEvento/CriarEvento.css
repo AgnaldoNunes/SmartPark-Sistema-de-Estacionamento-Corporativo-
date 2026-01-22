@@ -1,0 +1,108 @@
+.criar-evento-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.criar-evento-container h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #234986;
+}
+
+.criar-evento-container label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.criar-evento-container input,
+.criar-evento-container select {
+  width: 96%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #f1f5f9;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.criar-evento-container input:focus,
+.criar-evento-container select:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+.participante-item {
+  margin-bottom: 10px;
+}
+
+.criar-evento-container button {
+  margin-top: 14px;
+}
+
+.criar-evento-erro {
+  color: red;
+  text-align: center;
+  font-size: 15px;
+  margin-top: 16px;
+}
+
+.criar-evento-mensagem {
+  color: green;
+  text-align: center;
+  font-size: 15px;
+  margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  .criar-evento-container {
+    padding: 16px;
+    margin: 20px;
+  }
+
+  .criar-evento-container h2 {
+    font-size: 24px;
+  }
+}
+
+.participante-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.participante-row input {
+  flex: 1;
+}
+
+.btn-remover {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex;
+  transition: background-color 0.2s;
+  position: relative;
+  top: -8px;
+}
+
+.btn-remover:hover {
+  background-color: #c0392b;
+}
+

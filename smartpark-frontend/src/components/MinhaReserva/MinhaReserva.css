@@ -1,0 +1,149 @@
+.minha-reserva-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.minha-reserva-container h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #234986;
+}
+
+.minha-reserva-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.minha-reserva-input-row input[type="text"] {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 280px;
+  transition: border 0.3s ease;
+}
+
+.minha-reserva-input-row input[type="text"]:focus {
+  border-color: #234986;
+  outline: none;
+}
+
+.minha-reserva-mensagem {
+  color: #2e7d32;
+  text-align: center;
+  font-size: 16px;
+  margin: 16px 0;
+  padding: 10px;
+  background-color: #edf7ed;
+  border-radius: 6px;
+}
+
+.minha-reserva-erro {
+  color: #d32f2f;
+  text-align: center;
+  font-size: 16px;
+  margin: 16px 0;
+  padding: 10px;
+  background-color: #fde8e8;
+  border-radius: 6px;
+}
+
+.minha-reserva-lista {
+  margin-top: 24px;
+}
+
+.minha-reserva-lista h3 {
+  text-align: left;
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.minha-reserva-card {
+  background-color: #f1f5f9;
+  padding: 16px;
+  border-radius: 10px;
+  border-left: 5px solid #234986;
+  margin-bottom: 20px;
+}
+
+.minha-reserva-card p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.minha-reserva-card p strong {
+  color: #1e293b;
+}
+
+.minha-reserva-card button {
+  margin-right: 12px;
+  margin-top: 12px;
+}
+
+.abas-container {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.abas-container button {
+  padding: 10px 20px;
+  border: none;
+  background: #e2e8f0;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #334155;
+  transition: all 0.3s ease;
+}
+
+.abas-container button:hover {
+  background: #cbd5e1;
+}
+
+.abas-container button.aba-ativa {
+  background: #234986;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .minha-reserva-container {
+    padding: 16px;
+    margin: 20px;
+  }
+
+  .minha-reserva-container h2 {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+
+  .minha-reserva-input-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .minha-reserva-input-row input[type="text"] {
+    width: 100%;
+  }
+
+  .abas-container {
+    flex-wrap: wrap;
+  }
+
+  .minha-reserva-card p {
+    font-size: 14px;
+  }
+}

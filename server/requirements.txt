@@ -1,0 +1,12 @@
+Django
+pymongo
+djongo
+django-mongodb-engine
+djangorestframework
+requests
+djangorestframework
+django-redis
+redis
+django-cors-headers
+psycopg
+psycopg2-binary

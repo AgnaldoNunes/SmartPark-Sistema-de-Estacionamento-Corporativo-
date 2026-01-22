@@ -1,0 +1,111 @@
+.criar-reserva-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.criar-reserva-container h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #234986;
+}
+
+.criar-reserva-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.criar-reserva-form div {
+  display: flex;
+  flex-direction: column;
+}
+
+.criar-reserva-form label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.criar-reserva-form input,
+.criar-reserva-form select {
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #f1f5f9;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.criar-reserva-form input:focus,
+.criar-reserva-form select:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+.criar-reserva-form button {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 0 4px 6px 0;
+  transition: background 0.2s;
+  align-self: center;
+}
+
+.criar-reserva-form button:hover {
+  background-color: #125ea5;
+}
+
+.criar-reserva-mensagem {
+  color: green;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 16px;
+}
+
+.criar-reserva-erro {
+  color: red;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 16px;
+}
+
+.criar-reserva-container .vaga-info {
+  margin-top: 6px;
+  font-weight: 500;
+  text-align: center;
+  color: #1976d2;
+}
+
+@media (max-width: 600px) {
+  .criar-reserva-container {
+    padding: 16px;
+    margin: 20px;
+  }
+
+  .criar-reserva-container h2 {
+    font-size: 24px;
+  }
+}
+
+.criar-reserva-form .botao-abrir-mapa {
+  align-self: flex-start;
+  margin-top: 15px;
+}
+
+.vaga-escolhida {
+  font-weight: 500;
+  color: #333; 
+}
+
+

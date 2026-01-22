@@ -1,0 +1,57 @@
+.eventos-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.eventos-container h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #234986;
+}
+
+.evento-card {
+  background-color: #f1f5f9;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  border-left: 5px solid #234986;
+  font-size: 16px;
+  color: #333;
+}
+
+.eventos-erro {
+  color: red;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.eventos-mensagem {
+  color: green;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .eventos-container {
+    padding: 16px;
+    margin: 20px;
+  }
+
+  .eventos-container h2 {
+    font-size: 24px;
+  }
+
+  .evento-card {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
